@@ -1,4 +1,4 @@
-#comando para el texto: steghide extract -sf NOMBRE_DE_LA_IMAGEN_ENCONTRADA.jpg -p ""
+
 import hashlib
 import os
 
@@ -30,7 +30,7 @@ def buscar_archivo():
         
         if md5_actual == HASH_OBJETIVO:
             print("\n" + "="*40)
-            print(f"¡ENCONTRADO!")
+            print(f"¡ENCONTRADO! , abre la foto con: steghide extract -sf NOMBRE_DE_LA_IMAGEN_ENCONTRADA.jpg -p """)
             print(f"El archivo es: {archivo}")
             print("="*40 + "\n")
             encontrado = True
